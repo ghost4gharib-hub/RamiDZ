@@ -1,0 +1,21 @@
+{
+  "name": "رَمّي DZ - لعبة أوراق أونلاين",
+  "short_name": "رَمّي DZ",
+  "description": "العب الرَمّي مع أصدقائك أونلاين.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f5ef",
+  "theme_color": "#0e4d3b",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
